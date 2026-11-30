@@ -1,9 +1,5 @@
 > "I use technology in order to hate it more properly." — Nam June Paik
 
-Designer-engineer and critical urbanist. Studying how technology distorts civic trust, upends public governance and what we can do about it.
-
-Teaching in the Urban Technology program **University of Michigan (Taubman College)** while launching **[PurpleShirts](https://purpleshirts.org)** (Doctors Without Borders for technologists) and **Expeditionary Delivery School**. Previously: EIR at State Capacity AI (built **Occupant Indices** (AI economy benchmarks, acquired), led a 40-person practice advising federal  at **18F**, and mobilized the all-volunteer **PDX Digital Corps**. 
-
 [![Website](https://img.shields.io/badge/ronbronson.dev-000000?style=flat&logo=safari&logoColor=white)](https://www.ronbronson.dev)
 [![Blog](https://img.shields.io/badge/blog-FF5722?style=flat&logo=rss&logoColor=white)](https://blog.ronbronson.com)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/ronbronson.com)
