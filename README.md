@@ -1,6 +1,6 @@
 > "I use technology in order to hate it more properly." — Nam June Paik
 
-Designer-engineer and critical urbanist. I study how cities, public infrastructure, and high-stakes institutions behave under pressure, then ship the software and teams to intervene in them.
+Designer-engineer and critical urbanist. Studying how technology distorts civic trust, upends public governance and what we can do about it.
 
 Teaching in the Urban Technology program **University of Michigan (Taubman College)** while launching **[PurpleShirts](https://purpleshirts.org)** (Doctors Without Borders for technologists) and **Expeditionary Delivery School**. Previously: EIR at State Capacity AI (built **Occupant Indices** (AI economy benchmarks, acquired), led a 40-person practice advising federal  at **18F**, and mobilized the all-volunteer **PDX Digital Corps**. 
 
