@@ -2,7 +2,7 @@
 
 Designer-engineer and critical urbanist. Studying how technology distorts, upends public governance, and building the trust plumbing rails of agentic web. 😵 
 
-Teaching in the Urban Technology program at the **University of Michigan (Taubman College)** & building mobilization team & teaching delivery. Previously: EIR at State Capacity AI—where I built **Occupant Indices** (AI economy benchmarks, acquired), Head of Design & Strategic Comms at **18F** and Principal Sr. Advisor in TTS, Head of Digital in municipal & state govs. et. al. 
+Teaching in the Urban Technology program at the **University of Michigan (Taubman College)** and a stealth mobilization unit. Previously: EIR at State Capacity AI—where I built **Occupant Indices** (AI economy benchmarks, acquired), Head of Design & Strategic Comms at **18F** and Principal Sr. Advisor in TTS, Head of Digital in municipal & state govs. et. al. 
 
 [![Website](https://img.shields.io/badge/ronbronson.dev-000000?style=flat&logo=safari&logoColor=white)](https://www.ronbronson.dev)
 [![Blog](https://img.shields.io/badge/blog-FF5722?style=flat&logo=rss&logoColor=white)](https://blog.ronbronson.com)
