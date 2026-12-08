@@ -17,16 +17,16 @@ Teaching in the Urban Technology program at the **University of Michigan (Taubma
 [![npm](https://img.shields.io/npm/v/closedtab?label=closedtab)](https://www.npmjs.com/package/closedtab)
 [![npm](https://img.shields.io/npm/v/authorityy?label=authorityy)](https://www.npmjs.com/package/authorityy)
 [![PyPI](https://img.shields.io/pypi/v/varsityapex?label=varsityapex)](https://pypi.org/project/varsityapex/)
+[![PyPI](https://img.shields.io/pypi/v/project-seven-transactions?label=project-seven-transactions)](https://pypi.org/project/project-seven-transactions/)
 [![npm](https://img.shields.io/npm/v/red-pen-editor?label=red-pen-editor)](https://www.npmjs.com/package/red-pen-editor)
-[![skills.sh](https://img.shields.io/badge/skills.sh-closedtab-black)](https://skills.sh/quarterback/closedtab)
-[![skills.sh](https://skills.sh/b/quarterback/plain-as-day)](https://skills.sh/quarterback/plain-as-day)
+[![skills.sh](https://img.shields.io/badge/skills.sh-quarterback-black)](https://www.skills.sh/quarterback)
 
 | Package | What it does |
 | --- | --- |
 | [closedtab](https://github.com/quarterback/closedtab) · [npm](https://www.npmjs.com/package/closedtab) | Records agent work and checks its account against execution traces. |
 | [authorityy](https://github.com/quarterback/authorityy) · [npm](https://www.npmjs.com/package/authorityy) | Defines coding-agent permissions in an `AUTHORITIES.md` file and records permission checks and changes. |
 | [trafficlyte](https://github.com/quarterback/trafficlyte) | TypeScript SDK for evaluating proposed agent actions against delegated authority and policy. |
-| [project-seven](https://github.com/quarterback/project-seven) · [SDK](https://github.com/quarterback/project-seven/blob/main/docs/transaction-sdk.md) | Python SDK for tracking transactions, handling retries and reconciling receipts across organizations. |
+| [project-seven-transactions](https://github.com/quarterback/project-seven) · [PyPI](https://pypi.org/project/project-seven-transactions/) · [SDK](https://github.com/quarterback/project-seven/blob/main/docs/transaction-sdk.md) | Python SDK for tracking transactions, handling retries and reconciling receipts across organizations. |
 | [varsityapex](https://github.com/quarterback/varsity-apex-sdk) · [PyPI](https://pypi.org/project/varsityapex/) | Python SDK for importing and validating sports results. |
 | [prosekeep](https://github.com/quarterback/prosekeep) · [npm](https://www.npmjs.com/package/prosekeep) | Editorial standards, house style and writing checks for AI agents. |
 | [red-pen-editor](https://github.com/quarterback/red-pen-editor) · [npm](https://www.npmjs.com/package/red-pen-editor) | Local editorial tool that identifies what can be cut without changing meaning. |
