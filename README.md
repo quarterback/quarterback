@@ -23,14 +23,14 @@ Teaching in the Urban Technology program at the **University of Michigan (Taubma
 
 | Package | What it does |
 | --- | --- |
-| [closedtab](https://github.com/quarterback/closedtab) · [npm](https://www.npmjs.com/package/closedtab) | Records agent work and checks its account against execution traces. |
-| [authorityy](https://github.com/quarterback/authorityy) · [npm](https://www.npmjs.com/package/authorityy) | Defines coding-agent permissions in an `AUTHORITIES.md` file and records permission checks and changes. |
-| [trafficlyte](https://github.com/quarterback/trafficlyte) | TypeScript SDK for evaluating proposed agent actions against delegated authority and policy. |
-| [project-seven-transactions](https://github.com/quarterback/project-seven) · [PyPI](https://pypi.org/project/project-seven-transactions/) · [SDK](https://github.com/quarterback/project-seven/blob/main/docs/transaction-sdk.md) | Python SDK for tracking transactions, handling retries and reconciling receipts across organizations. |
-| [varsityapex](https://github.com/quarterback/varsity-apex-sdk) · [PyPI](https://pypi.org/project/varsityapex/) | Python SDK for importing and validating sports results. |
-| [prosekeep](https://github.com/quarterback/prosekeep) · [npm](https://www.npmjs.com/package/prosekeep) | Editorial standards, house style and writing checks for AI agents. |
-| [red-pen-editor](https://github.com/quarterback/red-pen-editor) · [npm](https://www.npmjs.com/package/red-pen-editor) | Local editorial tool that identifies what can be cut without changing meaning. |
-| [plain-language-default](https://github.com/quarterback/plain-as-day) · [npm](https://www.npmjs.com/package/plain-language-default) | Federal plain-language guidance for coding agents. |
+| [closedtab](https://github.com/quarterback/closedtab) · [npm](https://www.npmjs.com/package/closedtab) | Compare what an AI coding agent says it did with the recorded actions or changes between two Git commits. Find missing or unsupported claims. |
+| [authorityy](https://github.com/quarterback/authorityy) · [npm](https://www.npmjs.com/package/authorityy) | Set which files an AI coding agent may edit and which commands it may run. Record who granted permission and when it changes. |
+| [trafficlyte](https://github.com/quarterback/trafficlyte) | Use this TypeScript library to check an agent's proposed action before your application runs it. For example, check whether the agent can issue a refund or needs a manager's approval. |
+| [project-seven-transactions](https://github.com/quarterback/project-seven) · [PyPI](https://pypi.org/project/project-seven-transactions/) · [SDK](https://github.com/quarterback/project-seven/blob/main/docs/transaction-sdk.md) | Use this Python library to track requests sent to other organizations. If a response gets lost, check whether the request arrived before sending it again. Keep separate records of completion and disputes. |
+| [varsityapex](https://github.com/quarterback/varsity-apex-sdk) · [PyPI](https://pypi.org/project/varsityapex/) | Convert supported track and field PDFs, swimming reports, scorebook CSVs and match cards into JSON. Check scores and flag school names the software cannot match. |
+| [prosekeep](https://github.com/quarterback/prosekeep) · [npm](https://www.npmjs.com/package/prosekeep) | Give AI agents your writing rules, check drafts against those rules and compare revisions. |
+| [red-pen-editor](https://github.com/quarterback/red-pen-editor) · [npm](https://www.npmjs.com/package/red-pen-editor) | Find words and passages you can cut from a draft without changing its meaning. Runs on your computer. |
+| [plain-language-default](https://github.com/quarterback/plain-as-day) · [npm](https://www.npmjs.com/package/plain-language-default) | Install federal plain-language writing rules in projects that use Codex, Claude Code or Cursor. |
 
 ### Research and reference implementations
 
