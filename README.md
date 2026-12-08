@@ -13,19 +13,32 @@ Teaching in the Urban Technology program at the **University of Michigan (Taubma
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-%F0%9F%92%99%20quarterback-ff69b4?logo=github)](https://github.com/sponsors/quarterback)
 
 ### Tools
-[![npm](https://img.shields.io/npm/v/closedtab)](https://www.npmjs.com/package/closedtab)
-[![npm downloads](https://img.shields.io/npm/dm/closedtab)](https://www.npmjs.com/package/closedtab)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/quarterback/closedtab/blob/main/LICENSE)
-[![Node](https://img.shields.io/node/v/closedtab)](https://www.npmjs.com/package/closedtab)
+
+[![npm](https://img.shields.io/npm/v/closedtab?label=closedtab)](https://www.npmjs.com/package/closedtab)
+[![npm](https://img.shields.io/npm/v/authorityy?label=authorityy)](https://www.npmjs.com/package/authorityy)
+[![PyPI](https://img.shields.io/pypi/v/varsityapex?label=varsityapex)](https://pypi.org/project/varsityapex/)
+[![npm](https://img.shields.io/npm/v/red-pen-editor?label=red-pen-editor)](https://www.npmjs.com/package/red-pen-editor)
 [![skills.sh](https://img.shields.io/badge/skills.sh-closedtab-black)](https://skills.sh/quarterback/closedtab)
 [![skills.sh](https://skills.sh/b/quarterback/plain-as-day)](https://skills.sh/quarterback/plain-as-day)
-[![npm](https://img.shields.io/npm/v/red-pen-editor?label=red-pen-editor)](https://www.npmjs.com/package/red-pen-editor)
 
-- **[closedtab](https://github.com/quarterback/closedtab)** — Shared memory for human-agent work. A consistent after-action record of what you asked for, what the agent did, and the calls it made on its own. [npm](https://www.npmjs.com/package/closedtab)
-- **[red-pen-editor](https://github.com/quarterback/red-pen-editor)** — A free, local-first editorial judgment skill, npm CLI, and MCP server. Finds what can be deleted without diminishing a piece's meaning, accuracy, or voice. [npm](https://www.npmjs.com/package/red-pen-editor)
-- **[judgment-routing](https://github.com/quarterback/judgment-routing)** — Primitives for agentic decision-making.
+| Package | What it does |
+| --- | --- |
+| [closedtab](https://github.com/quarterback/closedtab) · [npm](https://www.npmjs.com/package/closedtab) | Records agent work and checks its account against execution traces. |
+| [authorityy](https://github.com/quarterback/authorityy) · [npm](https://www.npmjs.com/package/authorityy) | Defines coding-agent permissions in an `AUTHORITIES.md` file and records permission checks and changes. |
+| [trafficlyte](https://github.com/quarterback/trafficlyte) | TypeScript SDK for evaluating proposed agent actions against delegated authority and policy. |
+| [project-seven](https://github.com/quarterback/project-seven) · [SDK](https://github.com/quarterback/project-seven/blob/main/docs/transaction-sdk.md) | Python SDK for tracking transactions, handling retries and reconciling receipts across organizations. |
+| [varsityapex](https://github.com/quarterback/varsity-apex-sdk) · [PyPI](https://pypi.org/project/varsityapex/) | Python SDK for importing and validating sports results. |
+| [prosekeep](https://github.com/quarterback/prosekeep) · [npm](https://www.npmjs.com/package/prosekeep) | Editorial standards, house style and writing checks for AI agents. |
+| [red-pen-editor](https://github.com/quarterback/red-pen-editor) · [npm](https://www.npmjs.com/package/red-pen-editor) | Local editorial tool that identifies what can be cut without changing meaning. |
+| [plain-language-default](https://github.com/quarterback/plain-as-day) · [npm](https://www.npmjs.com/package/plain-language-default) | Federal plain-language guidance for coding agents. |
+
+### Research and reference implementations
+
+- **[Judgment Routing](https://github.com/quarterback/judgment-routing)** — Research behind Trafficlyte.
+- **[Absaroka Business Exchange](https://github.com/quarterback/project-seven)** — Business registration and delegated filing across independent government systems using X-Road.
+- **[Project Six](https://snaprates.app/)** — Independent verification of synthetic SNAP benefit decisions.
 - **[AAR](https://github.com/quarterback/AAR)** — After-action records as a Claude skill.
-- **[beachwave](https://github.com/quarterback/beachwave)** — A deployable reference for live audio rooms on ATProto. Sign in with OAuth, create a room, run your own version.
+- **[Beachwave](https://github.com/quarterback/beachwave)** — A deployable reference for live audio rooms on ATProto.
 
 ### Live Listening
 ![Last.fm Stats](https://github-readme-lastfm-stats.netlify.app/.netlify/functions/card?user=statechampion)
