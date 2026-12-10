@@ -1,6 +1,6 @@
 > "I use technology in order to hate it more properly." — Nam June Paik
 
-Designer-engineer and critical urbanist. Studying how technology distorts, upends public governance, and building the trust plumbing rails of agentic web. 😵 
+Designer-engineer and critical urbanist. Studying how technology distorts, upends public governance, and building the trust rails of agentic web. 😵 
 
 Teaching in the Urban Technology program at the **University of Michigan (Taubman College)** and a stealth mobilization unit. Previously: EIR at State Capacity AI—where I built **Occupant Indices** (AI economy benchmarks, acquired), Head of Design & Strategic Comms at **18F** and Principal Sr. Advisor in TTS, Head of Digital in municipal & state govs. et. al. 
 
