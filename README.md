@@ -26,7 +26,7 @@ Teaching in the Urban Technology program at the **University of Michigan (Taubma
 | [closedtab](https://github.com/quarterback/closedtab) · [npm](https://www.npmjs.com/package/closedtab) | Compare what an AI coding agent says it did with the recorded actions or changes between two Git commits. Find missing or unsupported claims. |
 | [authorityy](https://github.com/quarterback/authorityy) · [npm](https://www.npmjs.com/package/authorityy) | Set which files an AI coding agent may edit and which commands it may run. Record who granted permission and when it changes. |
 | [trafficlyte](https://github.com/quarterback/trafficlyte) | Use this TypeScript library to check an agent's proposed action before your application runs it. For example, check whether the agent can issue a refund or needs a manager's approval. |
-| [project-seven-transactions](https://github.com/quarterback/project-seven) · [PyPI](https://pypi.org/project/project-seven-transactions/) · [SDK](https://github.com/quarterback/project-seven/blob/main/docs/transaction-sdk.md) | Use this Python library to track requests sent to other organizations. If a response gets lost, check whether the request arrived before sending it again. Keep separate records of completion and disputes. |
+| [One Stop Business Portal SDK](https://github.com/quarterback/project-seven) · [PyPI](https://pypi.org/project/project-seven-transactions/) · [SDK](https://github.com/quarterback/project-seven/blob/main/docs/transaction-sdk.md) | Use this Python library to track requests sent to other organizations. If a response gets lost, check whether the request arrived before sending it again. Keep separate records of completion and disputes. |
 | [varsityapex](https://github.com/quarterback/varsity-apex-sdk) · [PyPI](https://pypi.org/project/varsityapex/) | Convert supported track and field PDFs, swimming reports, scorebook CSVs and match cards into JSON. Check scores and flag school names the software cannot match. |
 | [prosekeep](https://github.com/quarterback/prosekeep) · [npm](https://www.npmjs.com/package/prosekeep) | Give AI agents your writing rules, check drafts against those rules and compare revisions. |
 | [red-pen-editor](https://github.com/quarterback/red-pen-editor) · [npm](https://www.npmjs.com/package/red-pen-editor) | Find words and passages you can cut from a draft without changing its meaning. Runs on your computer. |
@@ -35,8 +35,8 @@ Teaching in the Urban Technology program at the **University of Michigan (Taubma
 ### Research and reference implementations
 
 - **[Judgment Routing](https://github.com/quarterback/judgment-routing)** — Research behind Trafficlyte.
-- **[Absaroka Business Exchange](https://github.com/quarterback/project-seven)** — Business registration and delegated filing across independent government systems using X-Road.
-- **[Project Six](https://snaprates.app/)** — Independent verification of synthetic SNAP benefit decisions.
+- **[One Stop Business Portal (OSBP)](https://github.com/quarterback/project-seven)** — Business registration and delegated filing across independent government systems.
+- **[Snaprates](https://snaprates.app/)** — Independent verification of synthetic SNAP benefit decisions.
 - **[AAR](https://github.com/quarterback/AAR)** — After-action records as a Claude skill.
 - **[Beachwave](https://github.com/quarterback/beachwave)** — A deployable reference for live audio rooms on ATProto.
 
