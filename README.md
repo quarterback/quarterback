@@ -1,9 +1,5 @@
 > "I use technology in order to hate it more properly." — Nam June Paik
 
-Designer-engineer and critical urbanist. Studying how technology distorts, upends public governance, and building the trust rails of agentic web. 😵 
-
-Teaching in the Urban Technology program at the **University of Michigan (Taubman College)** Previously: EIR at State Capacity AI, Head of Design & Strategic Comms at **18F** and Principal Sr. Advisor in TTS, Head of Digital in municipal & state govs. et. al. 
-
 [![Website](https://img.shields.io/badge/ronbronson.dev-000000?style=flat&logo=safari&logoColor=white)](https://www.ronbronson.dev)
 [![Blog](https://img.shields.io/badge/blog-FF5722?style=flat&logo=rss&logoColor=white)](https://blog.ronbronson.com)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/ronbronson.com)
