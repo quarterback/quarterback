@@ -1,8 +1,12 @@
+Founder of [Zeroback](https://zeroback.app), a free tool that hundreds of organizations use to activate their members. Assistant Professor of Practice in Urban Technology at the University of Michigan.
+
 > "I use technology in order to hate it more properly." — Nam June Paik
 
 [![Recent Last.fm tracks](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=statechampion&theme=transparent&count=5)](https://www.last.fm/user/statechampion)
 
 [![Website](https://img.shields.io/badge/ronbronson.dev-000000?style=flat&logo=safari&logoColor=white)](https://www.ronbronson.dev)
+[![Website](https://img.shields.io/badge/ronbronson.com-000000?style=flat&logo=safari&logoColor=white)](https://ronbronson.com)
+[![Website](https://img.shields.io/badge/ronbronson.design-000000?style=flat&logo=safari&logoColor=white)](https://ronbronson.design)
 [![Blog](https://img.shields.io/badge/blog-FF5722?style=flat&logo=rss&logoColor=white)](https://blog.ronbronson.com)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/ronbronson.com)
 [![npm](https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/~ronbronson)
@@ -18,6 +22,12 @@
 [![PyPI](https://img.shields.io/pypi/v/varsityapex?label=varsityapex)](https://pypi.org/project/varsityapex/)
 [![PyPI](https://img.shields.io/pypi/v/project-seven-transactions?label=project-seven-transactions)](https://pypi.org/project/project-seven-transactions/)
 [![npm](https://img.shields.io/npm/v/red-pen-editor?label=red-pen-editor)](https://www.npmjs.com/package/red-pen-editor)
+[![npm](https://img.shields.io/npm/v/trafficlyte?label=trafficlyte)](https://www.npmjs.com/package/trafficlyte)
+[![npm](https://img.shields.io/npm/v/kidpermissions?label=kidpermissions)](https://www.npmjs.com/package/kidpermissions)
+[![npm](https://img.shields.io/npm/v/hei-web?label=hei-web)](https://www.npmjs.com/package/hei-web)
+[![npm](https://img.shields.io/npm/v/prosekeep?label=prosekeep)](https://www.npmjs.com/package/prosekeep)
+[![npm](https://img.shields.io/npm/v/plain-language-default?label=plain-language-default)](https://www.npmjs.com/package/plain-language-default)
+[![npm](https://img.shields.io/npm/v/ux-writing?label=ux-writing)](https://www.npmjs.com/package/ux-writing)
 [![skills.sh](https://img.shields.io/badge/skills.sh-quarterback-black)](https://www.skills.sh/quarterback)
 
 | Package | What it does |
@@ -35,11 +45,11 @@
 
 ### Research and reference implementations
 
-- **[Judgment Routing](https://github.com/quarterback/judgment-routing)** — How Trafficlyte decides when a person needs to review an AI agent’s request.
-- **[One Stop Business Portal (OSBP)](https://github.com/quarterback/project-seven)** — Register a business in a fictional state or authorize someone to file on your behalf.
-- **[Snaprates](https://snaprates.app/)** — Review simulated food assistance cases to see how an independent check can catch payment errors.
-- **[AAR](https://github.com/quarterback/AAR)** — A Claude skill that helps you document what an agent did, where it departed from the plan and what to change next time.
-- **[Beachwave](https://github.com/quarterback/beachwave)** — Host live audio rooms with AT Protocol for sign-in and LiveKit for audio.
+- **[Judgment Routing](https://github.com/quarterback/judgment-routing)**: How Trafficlyte decides when a person needs to review an AI agent’s request.
+- **[One Stop Business Portal (OSBP)](https://github.com/quarterback/project-seven)**: Register a business in a fictional state or authorize someone to file on your behalf.
+- **[Snaprates](https://snaprates.app/)**: Review simulated food assistance cases to see how an independent check can catch payment errors.
+- **[AAR](https://github.com/quarterback/AAR)**: A Claude skill that helps you document what an agent did, where it departed from the plan and what to change next time.
+- **[Beachwave](https://github.com/quarterback/beachwave)**: Host live audio rooms with AT Protocol for sign-in and LiveKit for audio.
 
 
 ### Elsewhere
