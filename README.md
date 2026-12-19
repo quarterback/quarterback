@@ -1,4 +1,7 @@
 > "I use technology in order to hate it more properly." — Nam June Paik
+>
+> ### Live Listening
+![Last.fm Stats](https://github-readme-lastfm-stats.netlify.app/.netlify/functions/card?user=statechampion)
 
 [![Website](https://img.shields.io/badge/ronbronson.dev-000000?style=flat&logo=safari&logoColor=white)](https://www.ronbronson.dev)
 [![Blog](https://img.shields.io/badge/blog-FF5722?style=flat&logo=rss&logoColor=white)](https://blog.ronbronson.com)
@@ -37,8 +40,6 @@
 - **[AAR](https://github.com/quarterback/AAR)** — After-action records as a Claude skill.
 - **[Beachwave](https://github.com/quarterback/beachwave)** — A deployable reference for live audio rooms on ATProto.
 
-### Live Listening
-![Last.fm Stats](https://github-readme-lastfm-stats.netlify.app/.netlify/functions/card?user=statechampion)
 
 ### Elsewhere
 [Bluesky](https://bsky.app/profile/ronbronson.com) · [Literal](https://literal.club/ron) · [Record Club](https://record.club/ron) · [Last.fm](https://last.fm/user/statechampion)
