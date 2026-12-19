@@ -10,6 +10,16 @@
 [![Email](https://img.shields.io/badge/contact-333333?style=flat&logo=maildotru&logoColor=white)](mailto:ron@ronbronson.com)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-%F0%9F%92%99%20quarterback-ff69b4?logo=github)](https://github.com/sponsors/quarterback)
 
+
+### Tools
+
+[![npm](https://img.shields.io/npm/v/closedtab?label=closedtab)](https://www.npmjs.com/package/closedtab)
+[![npm](https://img.shields.io/npm/v/authorityy?label=authorityy)](https://www.npmjs.com/package/authorityy)
+[![PyPI](https://img.shields.io/pypi/v/varsityapex?label=varsityapex)](https://pypi.org/project/varsityapex/)
+[![PyPI](https://img.shields.io/pypi/v/project-seven-transactions?label=project-seven-transactions)](https://pypi.org/project/project-seven-transactions/)
+[![npm](https://img.shields.io/npm/v/red-pen-editor?label=red-pen-editor)](https://www.npmjs.com/package/red-pen-editor)
+[![skills.sh](https://img.shields.io/badge/skills.sh-quarterback-black)](https://www.skills.sh/quarterback)
+
 | Package | What it does |
 | --- | --- |
 | **closedtab** | Compare what an AI coding agent says it did with its activity log or Git history. Identify actions it left out and claims the evidence contradicts. |
