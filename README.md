@@ -1,4 +1,4 @@
-I use technology in order to hate it more properly." — Nam June Paik
+> "I use technology in order to hate it more properly." — Nam June Paik
 >
 > ### Live Listening
 [![Recent Last.fm tracks](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=statechampion&theme=transparent&count=5)](https://www.last.fm/user/statechampion)
