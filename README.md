@@ -1,4 +1,4 @@
-Founder of [Zeroback](https://zeroback.app), a free tool that hundreds of organizations use to activate their members. Assistant Professor of Practice in Urban Technology at the University of Michigan.
+
 
 > "I use technology in order to hate it more properly." — Nam June Paik
 
